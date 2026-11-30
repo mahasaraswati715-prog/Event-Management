@@ -2,7 +2,7 @@ import React from "react";
 import axios from "axios";
 import { Container, Row, Col, Form, Button, Alert, Spinner, Card } from "react-bootstrap";
 
-const API_BASE = "https://ligand-dev-7.onrender.com/api/users";
+const API_BASE = "event-management-9dw872lwy-mahasaraswati1.vercel.app/api/users";
 
 export default class ChangePassword extends React.Component {
   state = {

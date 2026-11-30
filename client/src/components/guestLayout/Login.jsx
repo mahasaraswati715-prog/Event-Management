@@ -29,7 +29,7 @@ const Login = () => {
     }
     setIsLoading(true);
     try {
-      const res = await axios.post("http://localhost:8000/api/users/login", formData);
+      const res = await axios.post("event-management-9dw872lwy-mahasaraswati1.vercel.app/api/users/login", formData);
       setMessage({ text: res.data.message, type: "success" });
       // Save user details in localStorage (optional)
       localStorage.setItem("user", JSON.stringify(res.data.user));

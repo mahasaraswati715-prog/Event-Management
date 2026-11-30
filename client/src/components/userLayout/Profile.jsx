@@ -11,7 +11,7 @@ import {
   Spinner
 } from 'react-bootstrap';
 
-const API_BASE = "http://localhost:8000/api/users";
+const API_BASE = "event-management-9dw872lwy-mahasaraswati1.vercel.app/api/users";
 
 const Profile = () => {
   const [profile, setProfile] = useState(null);
